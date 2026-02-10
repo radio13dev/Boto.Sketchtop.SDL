@@ -1,0 +1,26 @@
+{
+    // See https://go.microsoft.com/fwlink/?LinkId=733558
+    // for the documentation about the tasks.json format
+    "version": "2.0.0",
+    "inputs": [
+        {
+            "id": "unityPath",
+            "type": "pickString",
+            "description": "Unity Path:",
+            "options": [
+                "C:\\Program Files\\Unity\\Hub\\Editor\\6000.4.0b1\\Editor\\unity.exe"
+            ],
+            "default": "C:\\Program Files\\Unity\\Hub\\Editor\\6000.4.0a5\\Editor\\unity.exe"
+        }
+    ],
+    "tasks": [
+        {
+            "label": "Build",
+            "type": "shell",
+            "command": "cmake --build .",
+            "options": {
+                "cwd": "${workspaceFolder}/build"
+            }
+        }
+    ]
+}
